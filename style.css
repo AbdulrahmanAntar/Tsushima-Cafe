@@ -38,6 +38,7 @@ header {
   padding: 5px;
   background-color: #f4ece3c5;
   z-index: 100;
+  overflow: auto;
 }
 
 footer {
