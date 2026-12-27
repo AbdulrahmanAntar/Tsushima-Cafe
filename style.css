@@ -4,6 +4,10 @@ body {
   line-height: 1.6;
   background-color: #f4ece3;
   color: #2c1d14;
+  text-transform: capitalize;
+  background-image: url(images/header-background.png);
+  background-position: center;
+  background-blend-mode: soft-light;
 }
 
 h1,
@@ -11,12 +15,14 @@ h2,
 h3,
 .logo {
   font-family: Georgia;
+  text-shadow: 0px 0px 20px #6f4129bc;
 }
 
 .script {
   font-family: Georgia, 'Times New Roman', Times, serif;
   font-size: 28px;
   color: #6f4229;
+  text-shadow: 0px 0px 20px rgba(0, 0, 0, .4);
 }
 
 a {
@@ -24,7 +30,16 @@ a {
   text-decoration: none;
 }
 
-header,
+header {
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  padding: 5px;
+  background-color: #f4ece3c5;
+  z-index: 100;
+}
+
 footer {
   text-align: center;
   padding: 10px;
@@ -35,18 +50,32 @@ footer {
 }
 
 .logo {
-  display: block;
+  padding-left: 10px;
   font-size: 28px;
+}
+
+nav {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  width: 45%;
 }
 
 nav a {
   display: inline-block;
   margin: 5px 10px;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 10px;
+  padding: 4px 8px;
+  transition: color .3s,
+  background-color .3s;
 }
 
 nav a:hover {
-  color: #6f4229;
-  text-decoration: underline;
+  color: aliceblue;
+  background-color: #d9c6b2;
 }
 
 section,
@@ -71,6 +100,13 @@ section,
   border: 1px solid #e9ddd0;
   border-radius: 25px;
   overflow: hidden;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.4);
+  transition: all .3s;
+}
+
+.card:hover {
+  transform:scale(1.03);
+  box-shadow: 0 0 20px #e2753a;
 }
 
 .photo {
@@ -100,10 +136,11 @@ section,
 }
 
 .button:hover {
-  font-size: 1.5em;
+  font-size: 1.05em;
   border-radius: 3em;
   color: white;
   background-color: #6a391e;
+  box-shadow: 0 0 15px #e2753a;
 }
 
 .hero {
